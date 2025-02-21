@@ -1,5 +1,3 @@
-## Section Index
-
 1. [Home](https://github.com/Amphoreous/JotPK/wiki)
 
 2. [General Analysis](https://github.com/Amphoreous/JotPK/wiki/General-Analysis)
