@@ -1,13 +1,15 @@
-1. [Home](https://github.com/Amphoreous/JotPK/wiki)
+## Navigation
 
-2. [General Analysis](https://github.com/Amphoreous/JotPK/wiki/General-Analysis)
+-  [**🏠 Home**](https://github.com/Amphoreous/JotPK/wiki)
 
-3. [Design](https://github.com/Amphoreous/JotPK/wiki/Design)
+-   [**📊 General Analysis**](https://github.com/Amphoreous/JotPK/wiki/General-Analysis)
 
-4. [UI](https://github.com/Amphoreous/JotPK/wiki/UI)
+-  [**🎨 Design** ](https://github.com/Amphoreous/JotPK/wiki/Design)
 
-5. [Audio](https://github.com/Amphoreous/JotPK/wiki/Audio)
+-   [**🖥️ UI**](https://github.com/Amphoreous/JotPK/wiki/UI)
 
-6. [Art](https://github.com/Amphoreous/JotPK/wiki/Art)
+-  [**🔊 Audio** ](https://github.com/Amphoreous/JotPK/wiki/Audio)
 
-7. [External Links & References](https://github.com/Amphoreous/JotPK/wiki/External-Links-&-References)
+-   [**🖌️ Art**](https://github.com/Amphoreous/JotPK/wiki/Art)
+
+-  [**🔗 External Links & References** ](https://github.com/Amphoreous/JotPK/wiki/External-Links-&-References)
