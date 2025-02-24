@@ -3,13 +3,17 @@
 ## Menu Workflow
 
 ### Intro Screen
-- **Visuals:** A cinematic introduction featuring the Journey of the Prairie King logo, dynamic background art inspired by the Wild West, and ambient sound effects.
+- **Visuals:** A cinematic introduction featuring the Journey of the Prairie King logo with the name of our company, the members and the typical "Press "Space"" to play a sound of the arcade game and show the title screen.
+
+- **Transitions:** Animated fades and slide-ins.
+
+### Title Screen
 - **Options:**  
-  - **Start Game:** Begins a new playthrough.  
-  - **Options:** Allows adjustments to controls, sound, and display settings.  
-  - **High Scores:** Displays the leaderboard and recent top scores.  
+
+  - **Start:** Begins a new playthrough.  
+  - **Settings:** Allows adjustments to controls, sound, and display settings.  
   - **Credits:** Lists the development team and acknowledgments.
-- **Transitions:** Animated fades and slide-ins provide smooth navigation between menu screens.
+
 
 ### In-Game HUD
 - **Score & Coin Counter:**  
@@ -23,7 +27,7 @@
 - **Pause Menu:**  
   - Accessible via a dedicated button or key, offering options to resume, restart, adjust settings, or exit to the main menu.
 
-### End Game / High Score Screen
+### End Game Screen
 - **Layout:**  
   - Showcases the final score alongside a high score table.
   - Prompts the player to input initials for leaderboard records.

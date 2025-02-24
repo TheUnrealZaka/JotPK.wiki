@@ -13,6 +13,7 @@
 The twin-stick shooter genre evolved from early arcade classics such as [Robotron: 2084](https://en.wikipedia.org/wiki/Robotron%3A_2084) and [Smash TV](https://en.wikipedia.org/wiki/Smash_TV), which laid the foundation for high-intensity, dual-control gaming. Journey of the Prairie King pays homage to these pioneers while introducing its own thematic twist with a Western flair.
 
 ![Twin-Stick Shooter Action](https://steamuserimages-a.akamaihd.net/ugc/1826766786369218929/C31D5901A8FE923F2774F25B38FB91CFCF232286/)
+
 *In-game action from Journey of the Prairie King*
 
 ## Similar Games
@@ -26,11 +27,11 @@ The twin-stick shooter genre evolved from early arcade classics such as [Robotro
 - **Geometry Wars**  
   This modern reinterpretation of the twin-stick shooter emerged in the mid-2000s with its vibrant neon visuals and addictive gameplay. Although its aesthetic is markedly different, the core mechanics of dual-stick control and frenetic action remain central.
 
-Journey of the Prairie King differentiates itself through its thematic integration of the Wild West, blending traditional shooter dynamics with unique narrative elements and artistic style.
+**Journey of the Prairie King** differentiates itself through its thematic integration of the Wild West, blending traditional shooter dynamics with unique narrative elements and artistic style.
 
 ## History of the Game
 
-Journey of the Prairie King originated as a hidden arcade cabinet mini-game within the indie farming simulation **Stardew Valley**, developed by ConcernedApe. The mini-game quickly became a beloved easter egg among players, celebrated for its retro-inspired action and challenging gameplay.
+Journey of the Prairie King originated as an arcade cabinet within the indie farming simulation **Stardew Valley**, inside "The Stardrop Saloon", developed by **ConcernedApe**. The mini-game quickly became a beloved mini-game among players, celebrated for its retro-inspired action and challenging gameplay.
 
 Recognizing its potential, the game was later expanded into a standalone project for academic and developmental exploration. This enhanced version features:
 - **10 Distinct Rooms:** Each room offers unique enemy configurations and environmental challenges.
@@ -38,7 +39,7 @@ Recognizing its potential, the game was later expanded into a standalone project
 - **4 Power-Ups:** Boosts that enhance speed, firepower, or defense, providing strategic advantages.
 - **In-Game Store:** An integrated system for purchasing upgrades and extra lives, adding a tactical layer to the gameplay.
 
-This evolution—from a mini-game within Stardew Valley to a fully developed arcade shooter—showcases the enduring appeal and creative potential of Journey of the Prairie King.
+This evolution—from a mini-game within Stardew Valley to a fully developed arcade shooter—showcases the enduring appeal and creative potential of **Journey of the Prairie King**.
 
 ## External Links
 
