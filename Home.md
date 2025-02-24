@@ -5,7 +5,7 @@
 
 ## Game Description
 
-**Journey of the Prairie King** is an intense arcade-style twin-stick shooter set in the rugged wild west. Originally conceived as a mini-game within Stardew Valley, players assume the role of the daring Prairie King, navigating through a series of challenging rooms filled with bandits, monsters, and hidden traps. With every playthrough featuring permadeath mechanics, the game demands quick reflexes, strategic thinking, and continuous adaptation, making each run a unique adventure.
+**Journey of the Prairie King** is an intense arcade-style twin-stick shooter set in the rugged wild west. Originally conceived as a mini-game within Stardew Valley, players assume the role of the daring "Prairie King", navigating through a series of challenging rooms filled with bandits, monsters, and hidden traps. With every playthrough featuring permadeath mechanics, the game demands quick reflexes, strategic thinking, and continuous adaptation, making each run a unique adventure.
 
 ## Development Team
 
