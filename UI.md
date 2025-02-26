@@ -3,59 +3,86 @@
 ## Menu Workflow
 
 ### Intro Screen
+---
 - **Visuals:** A cinematic introduction featuring the Journey of the Prairie King logo with the name of our company, the members and the typical "Press "Space"" to play a sound of the arcade game and show the title screen.
 
 - **Transitions:** Animated fades and slide-ins.
 
 ### Title Screen
+---
+
 - **Options:**  
 
   - **Start:** Begins a new playthrough.  
-  - **Settings:** Allows adjustments to controls, sound, and display settings.  
-  - **Credits:** Lists the development team and acknowledgments.
 
+  - **Settings:** Allows adjustments to controls, sound, and display settings.  
 
 ### In-Game HUD
-- **Score & Coin Counter:**  
-  - Positioned at the top-right, clearly displaying the player’s current score and collected coins.
-- **Health Indicator:**  
-  - Located at the top-left, using themed icons (e.g., cowboy hats or star badges) to represent lives/health.
+---
+- **Lives & Coins Counter:**  
+
+  - Positioned at the left, on the middle of the screen, displaying the player’s current lives and collected coins.
+
+- **Countdown Timer:**  
+
+  - Located at the very top, using a clock icon and a decreasing green bar.
+
 - **Power-Up Display:**  
-  - Icons show active power-ups (such as rapid-fire, shield, speed boost, or extra life) along with a brief countdown timer.
-- **Mini-Map (Optional):**  
-  - A small overlay in one corner provides a simplified view of the current room layout, highlighting enemy positions and obstacles.
+
+  - This can be found at the top-left corner, icons show power-ups ready to be used.
+
 - **Pause Menu:**  
-  - Accessible via a dedicated button or key, offering options to resume, restart, adjust settings, or exit to the main menu.
+
+  - Accessible via `Esc` key, offering options to resume, adjust settings, or exit to the main menu.
 
 ### End Game Screen
+---
 - **Layout:**  
-  - Showcases the final score alongside a high score table.
-  - Prompts the player to input initials for leaderboard records.
+
+  - Shows a mesmerizing "The End" screen.
+
 - **Navigation:**  
-  - Options to restart the game, return to the main menu, or review game credits.
+
+  - Options to restart the game and return to the main menu.
 
 ## HUD Analysis
 
 The in-game UI is designed to be both thematic and functional:
+
 - **Clarity:**  
-  - Essential information (score, health, and power-ups) is presented with high contrast and legible fonts, ensuring that gameplay isn’t interrupted.
+
+  - Essential information (lives, coins and items) is presented with unique icons, ensuring that gameplay isn’t interrupted.
+
 - **Visual Consistency:**  
+
   - All elements use a cohesive Western-inspired design palette that complements the overall aesthetic of the game.
+
 - **Dynamic Feedback:**  
-  - Visual cues such as flashing icons for low health or animated power-up icons provide immediate feedback, helping players adapt to in-game events.
+
+  - Visual cues such as flashing icons for deaths or some exclusive animations for power-ups, provide immediate feedback.
+
 - **Minimal Distraction:**  
+
   - The UI layout is unobtrusive, keeping the player’s focus on the action while still providing necessary information.
 
 ## UI Sprite Sheet & Assets
 
 The comprehensive UI sprite sheet includes all visual elements needed for menu screens and the in-game HUD:
+
 - **Buttons & Icons:**  
-  - **Menu Buttons:** Designed with a rustic, aged-metal look to evoke the Western theme.
-  - **Health Icons:** Unique symbols such as cowboy hats or stars.
+
+  - **Menu Buttons:** Designed with a rustic look to evoke the Western theme.
+
+  - **Lives Icons:** Symbol with the Prairie King's head.
+
   - **Power-Up Icons:** Distinct and immediately recognizable symbols for each type of bonus.
-- **Bars & Counters:**  
-  - Health bars, coin counters, and progress indicators are rendered with a consistent style.
+
+- **Lives & Coins Counters:**  
+
+  - Lives & coin counters, are rendered with a consistent style.
+
 - **Typography:**  
+
   - Fonts chosen to reflect a rugged, frontier feel while maintaining high legibility across various resolutions.
 
 ![UI Sprite Sheet](https://via.placeholder.com/500x200.png?text=UI+Sprite+Sheet)
