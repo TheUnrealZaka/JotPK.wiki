@@ -8,9 +8,9 @@
 
 ## Genre
 
-**Journey of the Prairie King** is an arcade-style twin-stick shooter that fuses classic shooter mechanics with a distinctive Wild West aesthetic. In this genre, the player must navigate through a series of challenging rooms—dodging enemy attacks while unleashing a barrage of firepower. The twin-stick control scheme requires one stick for precise movement and the other for aiming, creating an intense, fast-paced gameplay experience that demands quick reflexes and strategic positioning.
+**Journey of the Prairie King** is an arcade-style twin-stick shooter that blends traditional shooter mechanics with a unique Wild West theme. In this fast-paced genre, players must navigate through a series of challenging rooms, avoiding enemy attacks while firing back with relentless precision. The twin-stick control system uses one stick for movement and the other for aiming, offering an intense gameplay experience that requires lightning-fast reflexes and strategic positioning to survive the onslaught.
 
-The twin-stick shooter genre evolved from early arcade classics such as [Robotron: 2084](https://en.wikipedia.org/wiki/Robotron%3A_2084) and [Smash TV](https://en.wikipedia.org/wiki/Smash_TV), which laid the foundation for high-intensity, dual-control gaming. Journey of the Prairie King pays homage to these pioneers while introducing its own thematic twist with a Western flair.
+The twin-stick shooter genre evolved from early arcade classics such as [Robotron: 2084](https://en.wikipedia.org/wiki/Robotron%3A_2084) and [Smash TV](https://en.wikipedia.org/wiki/Smash_TV), which established the foundation for high-intensity, dual-control gameplay. Journey of the Prairie King honors these pioneering titles while adding its own unique spin, infusing the action with a distinct Western flair.
 
 ![Twin-Stick Shooter Action](https://steamuserimages-a.akamaihd.net/ugc/1826766786369218929/C31D5901A8FE923F2774F25B38FB91CFCF232286/)
 
@@ -19,27 +19,33 @@ The twin-stick shooter genre evolved from early arcade classics such as [Robotro
 ## Similar Games
 
 - **Robotron: 2084**  
-  A seminal title in the twin-stick shooter genre, Robotron: 2084 (1982) set the standard with its relentless enemy waves and frantic, dual-control gameplay.
+  A groundbreaking title in the twin-stick shooter genre, Robotron: 2084 (1982) set the bar with its relentless waves of enemies and fast-paced, dual-control gameplay.
 
 - **Smash TV**  
-  Released in 1990, Smash TV builds upon the twin-stick formula by adding a game show setting and over-the-top action, challenging players with its fast-paced and unforgiving combat.
+  Released in 1990, Smash TV took the twin-stick formula further by adding a game show theme and over-the-top action, challenging players with its unforgiving, high-speed combat.
 
 - **Geometry Wars**  
-  This modern reinterpretation of the twin-stick shooter emerged in the mid-2000s with its vibrant neon visuals and addictive gameplay. Although its aesthetic is markedly different, the core mechanics of dual-stick control and frenetic action remain central.
+ Emerging in the mid-2000s, Geometry Wars modernized the twin-stick shooter with vibrant neon visuals and addictive gameplay. While its aesthetic differs, it retains the same core mechanics of dual-stick control and frenetic action.
 
-**Journey of the Prairie King** differentiates itself through its thematic integration of the Wild West, blending traditional shooter dynamics with unique narrative elements and artistic style.
+**Journey of the Prairie King** stands out by incorporating a Wild West theme, blending classic shooter mechanics with unique narrative elements and a distinct artistic style.
 
 ## History of the Game
 
-Journey of the Prairie King originated as an arcade cabinet within the indie farming simulation **Stardew Valley**, inside "The Stardrop Saloon", developed by **ConcernedApe**. The mini-game quickly became a beloved mini-game among players, celebrated for its retro-inspired action and challenging gameplay.
+Journey of the Prairie King originally appeared as an arcade mini-game within the indie farming simulator Stardew Valley, found inside "The Stardrop Saloon," developed by ConcernedApe. Quickly becoming a fan-favorite, it was praised for its retro-inspired action and challenging gameplay.
 
-Recognizing its potential, the game was later expanded into a standalone project for academic and developmental exploration. This enhanced version features:
-- **10 Distinct Rooms:** Each room offers unique enemy configurations and environmental challenges.
-- **3 Types of Enemies:** Standard foes, agile adversaries, and a formidable boss, each adding layers of challenge.
-- **4 Power-Ups:** Boosts that enhance speed, firepower, or defense, providing strategic advantages.
-- **In-Game Store:** An integrated system for purchasing upgrades and extra lives, adding a tactical layer to the gameplay.
+Recognizing its potential, the game was expanded into a standalone project for academic and developmental purposes. This enhanced version features:
 
-This evolution—from a mini-game within Stardew Valley to a fully developed arcade shooter—showcases the enduring appeal and creative potential of **Journey of the Prairie King**.
+- **13 Distinct Floors:** Each room presents unique enemy setups and environmental obstacles.
+
+- **7 Types of Enemies:** A mix of standard foes, powerful adversaries, and fast enemies, each type contributing its own layer of challenge to the gameplay.
+
+- **3 Types of Boss:** Each with unique abilities and attack patterns, offering distinct challenges for players to overcome.
+
+- **8 Power-Ups:** Boosts that enhance speed, firepower, or defense, providing strategic advantages.
+
+- **In-Game Store:** An integrated system where players can purchase upgrades and extra lives.
+
+This evolution— from a mini-game within Stardew Valley to a fully developed arcade shooter— highlights the lasting appeal and creative potential of  **Journey of the Prairie King**.
 
 ## External Links
 
@@ -49,4 +55,4 @@ This evolution—from a mini-game within Stardew Valley to a fully developed arc
 
 ---
 
-> **Note:** All images and content are used for educational purposes. Original game content is credited to ConcernedApe and its respective owners.
+> **Note:** All images and content are used for educational purposes. The original game content is credited to ConcernedApe and its respective owners.

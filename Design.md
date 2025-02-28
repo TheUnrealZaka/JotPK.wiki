@@ -2,12 +2,12 @@
 
 ## Narrative Structure
 
-**Journey of the Prairie King** transports players to a Wild West, where the Prairie King needs to get to his fiancé.
+**Journey of the Prairie King** takes players on a journey through the Wild West, where the Prairie King must battle his way through hordes of enemies to get to his fiancée.
 
 
 ## Level Analysis
 
-The game is structured around **13 distinct rooms**, each crafted to escalate in difficulty and challenge. Every room is designed with a unique layout and enemy configuration to keep the gameplay fresh and engaging.
+The game is divided into **13 distinct rooms**, each carefully designed to increase in difficulty and challenge. Every room offers a unique layout and enemy configuration, ensuring that the gameplay remains dynamic and engaging throughout the adventure.
 
 **Room Breakdown:**
 - **Rooms 1-4:**  
@@ -22,15 +22,15 @@ The game is structured around **13 distinct rooms**, each crafted to escalate in
 
   - *Objective:* Challenge a cowboy and fight him across a river.
 
-  - *Boss:* A cowboy trying to get away from the Prairie King.
+  - *Boss:* A cowboy attempting to escape the Prairie King.
 
-  - *Mechanics:* The cowboy will attack from side to side using a wooden wall to cover himself.
+  - *Mechanics:* The cowboy attacks from side to side while using a wooden wall for cover.
 
 - **Rooms 6-8:**  
 
-  - *Objective:* Increase intensity with more enemies (their speed is also increased).
+  - *Objective:* Increase the intensity with more enemies, along with faster movement.
 
-  - *Enemies:* Introduction of agile foes like Evil Butterfly, Mushroom.
+  - *Enemies:* Introduction of agile enemies like Evil Butterfly, Mushroom.
 
   - *Power-Ups:* Enhanced weaponry, speed boosts and bullets.
 
@@ -38,23 +38,23 @@ The game is structured around **13 distinct rooms**, each crafted to escalate in
 
   - *Objective:* Challenge the earlier cowboy and fight him across a river again but more difficult.
 
-  - *Boss:* A cowboy trying to get away from the Prairie King. 
+  - *Boss:* The same cowboy, now more relentless.
 
-  - *Mechanics:* The cowboy will attack from side to side using a wooden wall to cover himself as before but he will be faster, running and shooting.
+  - *Mechanics:* The cowboy attacks from side to side using a wooden wall for cover, but he is now faster, running and shooting at the player.
 
 - **Rooms 10-12:**  
 
-  - *Objective:* Prepare players for the climax by using faster enemies alongside slow ones but in more quantity.
+  - *Objective:* Prepare players for the climax by combining faster enemies with slower ones in greater numbers.
 
   - *Enemies:* Introduction of Mummies and Imps.
   
 - **Room 13 (Boss Room):**  
 
-  - *Objective:* Challenge the final boss, Fector, to get a pure heart that keeps him "alive", to gift it to the Prairie King's fiancé.
+  - *Objective:* Face the final boss, Fector, to acquire the Pure Heart, which is needed to gift it to the Prairie King’s fiancée.
 
-  - *Boss:* A vampire-like boss that wants to use the Pure Heart to keep living.
+  - *Boss:* Fector, a vampire-like boss who seeks to use the Pure Heart to extend his life.
 
-  - *Mechanics:* Movement is not restricted in this stage, and it's more difficult than the Cowboy. He can fire directly at the player or fire in eight directions. As his health decreases, he starts summoning extra enemies.
+  - *Mechanics:* There are no movement restrictions in this stage, and it's more challenging than the Cowboy. Fector can fire directly at the player or shoot in eight different directions. As his health depletes, he begins summoning additional enemies to overwhelm the player.
 
 ## Gameplay Mechanics
 
@@ -65,37 +65,37 @@ The game is structured around **13 distinct rooms**, each crafted to escalate in
   
 - **Enemy Interactions:**  
 
-  - Enemies spawn in waves, each with distinct behaviors. Standard foes follow simple paths while advanced enemies may exhibit faster attacks.
+  - Enemies spawn in waves, each with unique behaviors. Standard foes follow simple paths while advanced enemies may exhibit faster attacks.
 
   - Collision events trigger the death of the player and visual effects (e.g., sparks, explosion animations).
 
 - **Power-Up System:**  
 
-  - **Types:** Speed boost, rapid-fire, bullet damage, different items with their characteristics, and extra lives.
+  - **Types:** Speed boosts, rapid-fire upgrades, bullet damage increases, special items with unique effects, and extra lives.
 
-  - **Function:** Collecting power-ups not only enhances the player's offensive and defensive capabilities but also strategically alters gameplay dynamics during critical moments.
+  - **Function:** Collecting power-ups enhances the player's offensive and defensive capabilities, offering strategic advantages.
 
 - **In-Game Store:**  
 
-  - Allows players to spend collected coins on permanent upgrades or extra lives, adding a strategic resource management layer.
+  - Allows players to spend collected coins on permanent upgrades or extra lives.
 
 - **Event Handling:**
 
   - **Spawn Events:** Timed and situational triggers that introduce enemies and power-ups.
 
-  - **Collision Events:** Detect interactions between player projectiles, enemy hits, and environmental obstacles.
+  - **Collision Events:** Detect interactions between the player's projectiles, enemy hits, and environmental obstacles, leading to consequences like player death or enemy destruction.
 
 ## Controls
 
-The game supports both keyboard configurations, ensuring a responsive and intuitive experience:
+The game supports keyboard configurations, ensuring a smooth and intuitive gameplay experience:
 
 - **Keyboard Controls:**
 
-  - **Movement:** `W`, `A`, `S`, `D` keys control the player’s directional movement.
+  - **Movement:** `W`, `A`, `S`, `D` keys to move the player in any direction.
 
-  - **Shooting:**  `↑` `←` `↓` `→` keys control the bullets's direction.
+  - **Shooting:**  `↑` `←` `↓` `→` keys control the direction of the player's bullets.
 
-  - **Power-Up Activation:** `Space` allow use of collected power-ups (if an item is collected and the player already has an item in their inventory, the former would be consumed).
+  - **Power-Up Activation:** `Space` bar to use any collected power-ups. If the player already has an item in their inventory and picks up a new one, the latter will be consumed.
 
 <br>
 

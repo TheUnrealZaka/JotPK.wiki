@@ -5,7 +5,7 @@
 
 ## Game Description
 
-**Journey of the Prairie King** is an intense arcade-style twin-stick shooter set in the rugged wild west. Originally conceived as a mini-game within Stardew Valley, players assume the role of the daring "Prairie King", navigating through a series of challenging rooms filled with bandits, monsters, and hidden traps. With every playthrough featuring permadeath mechanics, the game demands quick reflexes, strategic thinking, and continuous adaptation, making each run a unique adventure.
+**Journey of the Prairie King** is an intense arcade-style twin-stick shooter set in the untamed wild west. What started as a mini-game within Stardew Valley has evolved into its own intense experience, where players take on the role of the "Prairie King". As they move through a series of increasingly difficult rooms, they'll face off against relentless monsters.With permadeath mechanics in every playthrough, the game keeps you on your toes, requiring quick reflexes and the ability to adapt on the fly, making each run feel like a brand-new challenge.
 
 ## Development Team
 
@@ -18,23 +18,23 @@
 ## Wiki Sections
 
 1. **[General Analysis](./General-Analysis.md)**  
-   *Explore the game’s genre, historical context, and analysis of similar titles.*
+   *Delve into the game’s genre, its historical influences, and comparisons with similar titles in the arcade shooter space.*
 
 2. **[Design](./Design.md)**  
-   *Dive into the narrative structure, level breakdown, gameplay mechanics, and control schemes.*
+   *Explore the narrative structure, level breakdown, gameplay mechanics, and control schemes.*
 
 3. **[UI](./UI.md)**  
-   *Review the menu workflows, HUD elements, and overall interface design.*
+   *Review the layout and workflows of the menu system, HUD elements, and overall interface design for smooth gameplay navigation.*
 
 4. **[Audio](./Audio.md)**  
-   *Discover the musical tracks, sound effects, and the audio implementation process.*
+   *Discover the soundtracks sound effects, and the audio implementation process.*
 
 5. **[Art](./Art.md)**  
-   *Examine the visual mood, concept art, sprite sheets, and level art assets.*
+   *Take a closer look at the visual style, including concept art, sprite sheets and level art assets.*
 
 6. **[Technical Documentation](./Technical-Documentation.md)**  
-   *Detail the implementation specifics, system requirements, and build instructions.*
+   *Provide an in-depth look at the technical implementation, system requirements, and instructions for building and running the game.*
 
 ---
 
-> **Note**: This documentation is developed as part of an academic assignment for the Video Game Design and Development degree project. All assets and content are for educational purposes only. Original game content is credited to its rightful owners.
+> **Note**: This documentation has been developed as part of an academic assignment for the Video Game Design and Development degree project. All assets and content are intended for educational purposes only. The original game content is credited to its rightful owners.

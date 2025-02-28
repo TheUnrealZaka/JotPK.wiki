@@ -4,9 +4,9 @@
 
 ### Intro Screen
 ---
-- **Visuals:** A cinematic introduction featuring the Journey of the Prairie King logo with the name of our company, the members and the typical "Press "Space"" to play a sound of the arcade game and show the title screen.
+- **Visuals:** The game opens with a cinematic introduction, showcasing the Journey of the Prairie King logo alongside our company name and team members. The iconic "Press 'Space'" prompt appears, and upon pressing `Space`, the classic arcade sound plays.
 
-- **Transitions:** Animated fades and slide-ins.
+- **Transitions:** Smooth animated fades and slide-ins enhance the visual experience.
 
 ### Title Screen
 ---
@@ -17,73 +17,78 @@
 
   - **Settings:** Allows adjustments to controls, sound, and display settings.  
 
+  - **How to Play:** Provides an overview of the game mechanics and controls.
+
+  - **Quit:** Exits the game and returns to the main menu or desktop.
+
+
 ### In-Game HUD
 ---
 - **Lives & Coins Counter:**  
 
-  - Positioned at the left, on the middle of the screen, displaying the player’s current lives and collected coins.
+  - Displayed on the left side, centered vertically, showing the player's current lives and collected coins.
 
 - **Countdown Timer:**  
 
-  - Located at the very top, using a clock icon and a decreasing green bar.
+  - Positioned at the top of the screen, featuring a clock icon and a decreasing green bar to indicate remaining time.
 
-- **Power-Up Display:**  
+- **Power-Up & Items Display:**  
 
-  - This can be found at the top-left corner, icons show power-ups ready to be used.
+  - Located in the top-left corner, displaying icons for available power-ups and items ready for use.
 
 - **Pause Menu:**  
 
-  - Accessible via `Esc` key, offering options to resume, adjust settings, or exit to the main menu.
+  - Activated by pressing the `Esc` key, providing options to resume gameplay, adjust settings, or return to the main menu.
 
 ### End Game Screen
 ---
 - **Layout:**  
 
-  - Shows a mesmerizing "The End" screen.
+  - Displays a captivating "The End" screen to conclude the playthrough.
 
 - **Navigation:**  
 
-  - Options to restart the game and return to the main menu.
+  - Provides options to restart the game or return to the main menu.
 
 ## HUD Analysis
 
-The in-game UI is designed to be both thematic and functional:
+The in-game UI is designed to be both immersive and easy to navigate:
 
-- **Clarity:**  
+- **Clear & Intuitive:**  
 
-  - Essential information (lives, coins and items) is presented with unique icons, ensuring that gameplay isn’t interrupted.
+  - Important details like lives, coins, and items are displayed with distinct icons and out of the game screen, ensuring players can stay informed without disrupting the gameplay.
 
-- **Visual Consistency:**  
+- **Cohesive Design:**  
 
-  - All elements use a cohesive Western-inspired design palette that complements the overall aesthetic of the game.
+  - Every UI element follows a consistent Western-inspired style, blending flawlessly with the game’s aesthetic.
 
 - **Dynamic Feedback:**  
 
-  - Visual cues such as flashing icons for deaths or some exclusive animations for power-ups, provide immediate feedback.
+  - Visual cues such as flashing icons for deaths or some exclusive animations for power-ups, provide immediate feedback, keeping players engaged.
 
-- **Minimal Distraction:**  
+- **Unobtrusive Layout:**
 
-  - The UI layout is unobtrusive, keeping the player’s focus on the action while still providing necessary information.
+  -  The interface is minimal yet effective, delivering essential information without messing with the screen or distracting from the action.
 
 ## UI Sprite Sheet & Assets
 
-The comprehensive UI sprite sheet includes all visual elements needed for menu screens and the in-game HUD:
+The UI sprite sheet contains all the essential visual elements for both the menu screens and in-game HUD, ensuring a cohesive look.
 
 - **Buttons & Icons:**  
 
-  - **Menu Buttons:** Designed with a rustic look to evoke the Western theme.
+  - **Menu Buttons:** Styled with a rustic, Western-inspired design to match the game’s theme.
 
-  - **Lives Icons:** Symbol with the Prairie King's head.
+  - **Lives Icons:** Features the Prairie King's head as a recognizable symbol.
 
-  - **Power-Up Icons:** Distinct and immediately recognizable symbols for each type of bonus.
+  - **Power-Up Icons:** Clearly distinguishable symbols for each type of power-ups, making them easy to identify at a glance.
 
 - **Lives & Coins Counters:**  
 
-  - Lives & coin counters, are rendered with a consistent style.
+  - Designed with a consistent aesthetic to maintain visual harmony across the UI.
 
 - **Typography:**  
 
-  - Fonts chosen to reflect a rugged, frontier feel while maintaining high legibility across various resolutions.
+  - Carefully selected fonts that capture the rugged frontier atmosphere while remaining highly legible across different screen resolutions.
 
 ![UI Sprite Sheet](https://via.placeholder.com/500x200.png?text=UI+Sprite+Sheet)
 *A sample UI sprite sheet placeholder*
@@ -92,10 +97,9 @@ The comprehensive UI sprite sheet includes all visual elements needed for menu s
 
 - **Control Customization:**  
   - Players can remap keyboard keys or gamepad buttons to suit their play style.
-- **Display Options:**  
-  - High-contrast and adjustable text size settings are available for improved accessibility.
+
 - **Responsive Layout:**  
-  - The UI scales dynamically to accommodate different screen resolutions and aspect ratios, ensuring a seamless experience on desktops, tablets, and mobile devices.
+  - The UI automatically adjusts to different screen resolutions and aspect ratios, ensuring a smooth experience across desktop devices.
 
 ---
 
