@@ -17,22 +17,22 @@
 
 ## Wiki Sections
 
-1. **[General Analysis](./General-Analysis.md)**  
+1. **[General Analysis](./General-Analysis)**  
    *Delve into the game’s genre, its historical influences, and comparisons with similar titles in the arcade shooter space.*
 
-2. **[Design](./Design.md)**  
+2. **[Design](./Design)**  
    *Explore the narrative structure, level breakdown, gameplay mechanics, and control schemes.*
 
-3. **[UI](./UI.md)**  
+3. **[UI](./UI)**  
    *Review the layout and workflows of the menu system, HUD elements, and overall interface design for smooth gameplay navigation.*
 
-4. **[Audio](./Audio.md)**  
+4. **[Audio](./Audio)**  
    *Discover the soundtracks sound effects, and the audio implementation process.*
 
-5. **[Art](./Art.md)**  
+5. **[Art](./Art)**  
    *Take a closer look at the visual style, including concept art, sprite sheets and level art assets.*
 
-6. **[Technical Documentation](./Technical-Documentation.md)**  
+6. **[Technical Documentation](./Technical-Documentation)**  
    *Provide an in-depth look at the technical implementation, system requirements, and instructions for building and running the game.*
 
 ---
