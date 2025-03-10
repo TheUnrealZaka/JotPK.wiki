@@ -31,8 +31,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
   - Level art includes a desert, a forest and a graveyard (excluding the final scene where the Prairie King reaches her fiancée). 
 
-  - Tiles and backgrounds are created with power-of-two dimensions (e.g., 256x256) for optimal integration and performance.
-
 <br>
 
 *Example Level Tileset:*
