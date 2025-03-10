@@ -52,6 +52,10 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
         ![Imp](https://via.placeholder.com/256x256.png?text=Imp)
 
+      - Gopher
+
+        ![Gopher](https://via.placeholder.com/256x256.png?text=Gopher)
+
 - **Item & Explosion Sprites:**  
 
   - Detailed sprites for collectible power-ups, coins, and environmental hazards.  
@@ -60,47 +64,47 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - 1 Coin
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![1 Coin](https://via.placeholder.com/256x256.png?text=1+Coin)
 
       - 5 Coin
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![5 Coin](https://via.placeholder.com/256x256.png?text=5+Coin)
 
       - 1-Up
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![1-Up](https://via.placeholder.com/256x256.png?text=1-Up)
 
       - Coffee
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Coffee](https://via.placeholder.com/256x256.png?text=Coffee)
 
       - Heavy Machine Gun
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Heavy Machine Gun](https://via.placeholder.com/256x256.png?text=MuHeavy+Machine+Gunmy)
 
       - Screen Nuke
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Screen Nuke](https://via.placeholder.com/256x256.png?text=Screen+Nuke)
 
       - Shotgun
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Shotgun](https://via.placeholder.com/256x256.png?text=Shotgun)
 
       - Smoke Bomb
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Smoke Bomb](https://via.placeholder.com/256x256.png?text=Smoke+Bomb)
 
       - Sheriff Badge
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Sheriff Badge](https://via.placeholder.com/256x256.png?text=Sheriff+Badge)
 
       - Tombstone
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Tombstone](https://via.placeholder.com/256x256.png?text=Tombstone)
 
       - Wagon Wheel
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Wagon Wheel](https://via.placeholder.com/256x256.png?text=Wagon+Wheel)
 
 <br>
 
