@@ -32,23 +32,25 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Orc
 
-        ![Orc](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Orc](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/orc.gif)
 
       - Spikeball
 
-        ![Spikeball](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Spikeball](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/spikeball.gif)
+
+        ![Spikeball](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/spikeball2.gif)
 
       - Ogre
 
-        ![Ogre](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Ogre](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/ogre.gif)
 
       - Mushroom
 
-        ![Mushroom](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Mushroom](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/mushroom.gif)
 
       - Evil Butterfly
 
-        ![Evil Butterfly](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Evil Butterfly](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/evilbutterfly.gif)
 
       - Mummy
 
