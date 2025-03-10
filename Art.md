@@ -144,9 +144,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
 <br>
 
-*Example Sprite Sheet:*
-
-![Sprite Sheet](https://via.placeholder.com/256x256.png?text=Sprite+Sheet)
 *Sample sprite sheet for Journey of the Prairie King*
 
 ## Level Art
@@ -171,9 +168,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
 <br>
 
-*Example Level Tileset:*
-
-![Level Tileset](https://via.placeholder.com/256x256.png?text=Tileset)
 *Example tileset for a frontier-themed level*
 
 
