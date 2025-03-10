@@ -90,8 +90,18 @@ The UI sprite sheet contains all the essential visual elements for both the menu
 
   - Carefully selected fonts that capture the rugged frontier atmosphere while remaining highly legible across different screen resolutions.
 
-![UI Sprite Sheet](https://via.placeholder.com/500x200.png?text=UI+Sprite+Sheet)
-*A sample UI sprite sheet placeholder*
+- **Typography:**  
+
+  - Timer
+    a
+
+  - Lives
+
+    a
+
+  - Coins
+
+    a
 
 ## Customizability & Accessibility
 
