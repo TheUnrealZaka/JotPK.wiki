@@ -48,6 +48,10 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
         ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
 
+      - Imp
+
+        ![Imp](https://via.placeholder.com/256x256.png?text=Imp)
+
 - **Item & Explosion Sprites:**  
 
   - Detailed sprites for collectible power-ups, coins, and environmental hazards.  
