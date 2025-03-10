@@ -18,6 +18,8 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
   - Explosions and special effects are animated over several frames to enhance the impact of combat.
 
+<br>
+
 *Example Sprite Sheet:*
 
 ![Sprite Sheet](https://via.placeholder.com/256x256.png?text=Sprite+Sheet)
