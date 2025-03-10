@@ -74,83 +74,83 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - 1 Coin
 
-        ![1 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![1 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - 5 Coin
 
-        ![5 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![5 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - 1-Up
 
-        ![1-Up](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![1-Up](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Coffee
 
-        ![Coffee](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i5.gif)
+        ![Coffee](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i5.png)
 
       - Heavy Machine Gun
 
-        ![Heavy Machine Gun](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i2.gif)
+        ![Heavy Machine Gun](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i2.png)
 
       - Screen Nuke
 
-        ![Screen Nuke](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i3.gif)
+        ![Screen Nuke](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i3.png)
 
       - Shotgun
 
-        ![Shotgun](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i6.gif)
+        ![Shotgun](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i6.png)
 
       - Smoke Bomb
 
-        ![Smoke Bomb](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i8.gif)
+        ![Smoke Bomb](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i8.png)
 
       - Sheriff Badge
 
-        ![Sheriff Badge](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i7.gif)
+        ![Sheriff Badge](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i7.png)
 
       - Tombstone
 
-        ![Tombstone](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i4.gif)
+        ![Tombstone](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i4.png)
 
       - Wagon Wheel
 
-        ![Wagon Wheel](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i1.gif)
+        ![Wagon Wheel](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/i1.png)
 
       - Boots 1
 
-        ![Boots 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Boots 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Boots 2
 
-        ![Boots 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Boots 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Gun 1
 
-        ![Gun 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Gun 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Gun 2
 
-        ![Gun 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Gun 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Gun 3
 
-        ![Gun 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Gun 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Gun 4
 
-        ![Gun 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Gun 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Ammo 1
 
-        ![Ammo 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Ammo 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Ammo 2
 
-        ![Ammo 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Ammo 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
       - Ammo 3
 
-        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.gif)
+        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
 
 <br>
 
