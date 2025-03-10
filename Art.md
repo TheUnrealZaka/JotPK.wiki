@@ -156,7 +156,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
           - Map 1
 
-            ![Map 2](https://via.placeholder.com/256x256.png?text=Map+1)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%201.gif)
 
           - Map 2
 
