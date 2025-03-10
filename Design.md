@@ -91,7 +91,7 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
 - **Friendlies Interactions:**
 
-      - Gopher:
+  - Gopher:
 
 - **Power-Up System:**  
 
