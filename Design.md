@@ -24,6 +24,8 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
   - *Boss:* A cowboy attempting to escape the Prairie King.
 
+      - Has 50 HP, and he shoots the player until he runs out of bullets. After that, he hides behind a fence (the player cannot shoot through it) to reload and shoot again.
+
   - *Mechanics:* The cowboy attacks from side to side while using a wooden wall for cover.
 
 - **Rooms 6-8:**  
@@ -40,6 +42,8 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
   - *Boss:* The same cowboy, now more relentless.
 
+      - Second fight against the Cowboy. Has 100 HP, and he shoots the player until he runs out of bullets. After that, he hides behind a fence (the player cannot shoot through it) to reload and shoot again.
+
   - *Mechanics:* The cowboy attacks from side to side using a wooden wall for cover, but he is now faster, running and shooting at the player.
 
 - **Rooms 10-12:**  
@@ -53,6 +57,8 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
   - *Objective:* Face the final boss, Fector, to acquire the Pure Heart, which is needed to gift it to the Prairie King’s fiancée.
 
   - *Boss:* Fector, a vampire-like boss who seeks to use the Pure Heart to extend his life.
+
+      - Has 350 HP, can fire directly at the player, or in eight directions as with the Wheel power-up. As his health decreases, he starts summoning enemies.
 
   - *Mechanics:* There are no movement restrictions in this stage, and it's more challenging than the Cowboy. Fector can fire directly at the player or shoot in eight different directions. As his health depletes, he begins summoning additional enemies to overwhelm the player.
 
