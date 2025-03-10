@@ -74,15 +74,15 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - 1 Coin
 
-        ![1 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![1 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Counter_Coins.png)
 
       - 5 Coin
 
-        ![5 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![5 Coin](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e10.png)
 
       - 1-Up
 
-        ![1-Up](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![1-Up](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Counter_Lives.png)
 
       - Coffee
 
