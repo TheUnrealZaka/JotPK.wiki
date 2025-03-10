@@ -150,6 +150,8 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
   - Each of the 13 game maps features a unique tileset designed as PNG images with transparency.
 
+  - Level art includes a prairie, a forest and a graveyard (excluding the final scene where the Prairie King reaches her fiancée). 
+
       - Area 1 - Prairie
 
           - Map 1
@@ -208,7 +210,9 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
             ![Map 4](https://via.placeholder.com/256x256.png?text=Map+4)
 
-  - Level art includes a prairie, a forest and a graveyard (excluding the final scene where the Prairie King reaches her fiancée). 
+      - Final Scene
+
+       ![Final Scene](https://via.placeholder.com/256x256.png?text=Final+Scene)
 
 <br>
 
