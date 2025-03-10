@@ -144,8 +144,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
 <br>
 
-*Sample sprite sheet for Journey of the Prairie King*
-
 ## Level Art
 
 - **Backgrounds & Tilesets:**  
@@ -167,9 +165,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
   - Level art includes a desert, a forest and a graveyard (excluding the final scene where the Prairie King reaches her fiancée). 
 
 <br>
-
-*Example tileset for a frontier-themed level*
-
 
 ## Art Production & Tools
 
