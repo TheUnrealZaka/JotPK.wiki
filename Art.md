@@ -29,7 +29,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
 - **Backgrounds & Tilesets:**  
 
-  - Each of the 13 game rooms features a unique tileset designed as PNG images with transparency.  
+  - Each of the 3 game areas features a unique tileset designed as PNG images with transparency.  
 
   - Level art includes a desert, a forest and a graveyard (excluding the final scene where the Prairie King reaches her fiancée). 
 
