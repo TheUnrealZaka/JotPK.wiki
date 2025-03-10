@@ -118,39 +118,39 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Boots 1
 
-        ![Boots 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Boots 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e4.png)
 
       - Boots 2
 
-        ![Boots 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Boots 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e5.png)
 
       - Gun 1
 
-        ![Gun 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Gun 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e1.png)
 
       - Gun 2
 
-        ![Gun 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Gun 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e2.png)
 
       - Gun 3
 
-        ![Gun 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Gun 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e3.png)
 
       - Gun 4
 
-        ![Gun 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Gun 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e6.png)
 
       - Ammo 1
 
-        ![Ammo 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Ammo 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e7.png)
 
       - Ammo 2
 
-        ![Ammo 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Ammo 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e8.png)
 
       - Ammo 3
 
-        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/name.png)
+        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/e9.png)
 
 <br>
 
