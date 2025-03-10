@@ -44,10 +44,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
         ![Evil Butterfly](https://via.placeholder.com/256x256.png?text=Evil+Butterfly)
 
-      - Imp
-
-        ![Imp](https://via.placeholder.com/256x256.png?text=Imp)
-
       - Mummy
 
         ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
@@ -57,6 +53,50 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
   - Detailed sprites for collectible power-ups, coins, and environmental hazards.  
 
   - Explosions and special effects are animated over several frames to enhance the impact of combat.
+
+      - 1 Coin
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - 5 Coin
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - 1-Up
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Coffee
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Heavy Machine Gun
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Screen Nuke
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Shotgun
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Smoke Bomb
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Sheriff Badge
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Tombstone
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
+      - Wagon Wheel
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
 
 <br>
 
