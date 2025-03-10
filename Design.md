@@ -61,7 +61,7 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 **Core Mechanics:**
 - **Twin-Stick Control:**  
 
-  - One stick (or set of keys) handles movement while the other independently aims and fires in any direction.
+  - One stick (or set of keys) handles movement while the other (or the arrow keys) independently aims and fires in any direction.
   
 - **Enemy Interactions:**  
 
