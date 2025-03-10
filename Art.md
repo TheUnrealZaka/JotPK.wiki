@@ -156,19 +156,19 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
           - Map 1
 
-            ![Map 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%201.gif)
+            ![Map 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201.gif)
 
           - Map 2
 
-            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%201_2.gif)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201_2.gif)
 
           - Map 3
 
-            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%201_3.gif)
+            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201_3.gif)
 
           - Map 4
 
-            ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%201_4.gif)
+            ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201_4.gif)
 
           - Map 5
 
@@ -178,15 +178,15 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
           - Map 1
 
-            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%202.gif)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%202.gif)
 
           - Map 2
 
-            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%202_2.gif)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%202_2.gif)
 
           - Map 3
 
-            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%202_3.gif)
+            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%202_3.gif)
 
           - Map 4
 
@@ -196,19 +196,19 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
           - Map 1
 
-            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%203.gif)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203.gif)
 
           - Map 2
 
-            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%203_2.gif)
+            ![Map 2](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203_2.gif)
 
           - Map 3
 
-            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%203_3.gif)
+            ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203_3.gif)
 
           - Map 4
 
-            ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Area%203_Boss.gif)
+            ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203_Boss.gif)
 
       - Final Scene
 
