@@ -8,7 +8,7 @@
 
 ## Genre
 
-**Journey of the Prairie King** is an arcade-style twin-stick shooter that blends traditional shooter mechanics with a unique Wild West theme. In this fast-paced genre, players must navigate through a series of challenging rooms, avoiding enemy attacks while firing back with relentless precision. The twin-stick control system uses one stick for movement and the other for aiming, offering an intense gameplay experience that requires lightning-fast reflexes and strategic positioning to survive the onslaught.
+**Journey of the Prairie King** is an arcade-style twin-stick shooter that blends traditional shooter mechanics with a unique Wild West theme. In this fast-paced genre, players must navigate through a series of challenging rooms, avoiding enemy attacks while firing back with relentless precision. The twin-stick control system uses one stick (or the W, A, S, D keys) for movement and the other (or the arrow keys) for aiming, offering an intense gameplay experience that requires lightning-fast reflexes and strategic positioning to survive the onslaught.
 
 The twin-stick shooter genre evolved from early arcade classics such as [Robotron: 2084](https://en.wikipedia.org/wiki/Robotron%3A_2084) and [Smash TV](https://en.wikipedia.org/wiki/Smash_TV), which established the foundation for high-intensity, dual-control gameplay. Journey of the Prairie King honors these pioneering titles while adding its own unique spin, infusing the action with a distinct Western flair.
 
