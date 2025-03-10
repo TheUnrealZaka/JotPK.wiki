@@ -226,6 +226,10 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
 <br>
 
+- Complete Sprite Sheet
+
+![Complete Sprite Sheet](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/PC%20Computer%20-%20Stardew%20Valley%20-%20Journey%20of%20the%20Prairie%20King.png)
+
 ## Art Production & Tools
 
 - **Software Used:**  
