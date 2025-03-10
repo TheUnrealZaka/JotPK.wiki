@@ -64,7 +64,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Gopher
 
-        ![Gopher](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Gopher](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/gopher.gif)
 
 - **Item & Explosion Sprites:**  
 
