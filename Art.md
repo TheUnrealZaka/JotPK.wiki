@@ -170,7 +170,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
             ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201_4.gif)
 
-          - Map 5
+          - Map 5 - Boss
 
             ![Map 5](https://via.placeholder.com/256x256.png?text=Map+5)
 
@@ -188,9 +188,9 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
             ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%202_3.gif)
 
-          - Map 4
+          - Map 4 - Boss
 
-            ![Map 4](https://via.placeholder.com/256x256.png?text=Map+4)
+            ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%202_Boss.gif)
 
       - Area 3 - Graveyard
 
@@ -206,7 +206,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
             ![Map 3](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203_3.gif)
 
-          - Map 4
+          - Map 4 - Boss
 
             ![Map 4](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%203_Boss.gif)
 
