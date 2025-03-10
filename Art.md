@@ -12,6 +12,46 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
   - Animations cover multiple states such as idle, running, shooting, and dying.
 
+      - Cowboy (Player)
+
+        ![Cowboy Player](https://via.placeholder.com/256x256.png?text=Cowboy+Player)
+
+      - Cowboy (Boss)
+
+        ![Cowboy Boss](https://via.placeholder.com/256x256.png?text=Cowboy+Boss)
+
+      - Fector (Boss)
+
+        ![Fector](https://via.placeholder.com/256x256.png?text=Fector)
+
+      - Orc
+
+        ![Orc](https://via.placeholder.com/256x256.png?text=Orc)
+
+      - Spikeball
+
+        ![Spikeball](https://via.placeholder.com/256x256.png?text=Spikeball)
+
+      - Ogre
+
+        ![Ogre](https://via.placeholder.com/256x256.png?text=Ogre)
+
+      - Mushroom
+
+        ![Mushroom](https://via.placeholder.com/256x256.png?text=Mushroom)
+
+      - Evil Butterfly
+
+        ![Evil Butterfly](https://via.placeholder.com/256x256.png?text=Evil+Butterfly)
+
+      - Imp
+
+        ![Imp](https://via.placeholder.com/256x256.png?text=Imp)
+
+      - Mummy
+
+        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+
 - **Item & Explosion Sprites:**  
 
   - Detailed sprites for collectible power-ups, coins, and environmental hazards.  
