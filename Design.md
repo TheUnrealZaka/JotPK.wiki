@@ -67,6 +67,20 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
   - Enemies spawn in waves, each with unique behaviors. Standard foes follow simple paths while advanced enemies may exhibit faster attacks.
 
+      - Orc: Has 1 HP and walks slowly towards the player and spawns in large numbers. Appears in Stage 1.
+
+      - Spikeball: Has 2 HP (7 HP once deployed) and, when it enters the area, walks to a random location to deploy into an armored spikeball that damages the player on contact. Appears in Stage 1.
+
+      - Ogre: Has 3 HP and walks slowly and destroys spikeballs on contact. Appears in Stages 1 and 2.
+
+      - Mushroom: Has 2 HP and walks quickly towards the player (has the same speed as the player without speed upgrades). Appears in Stage 2.
+
+      - Evil Butterfly: Has 1 HP and flies towards the player, avoiding any obstacle. Appears in Stage 2.
+
+      - Mummy: Has 6 HP and walks slowly towards the player and spawns in large hordes. Appears in Stage 3.
+
+      - Imp: Has 3 HP and flies towards the player, avoiding any obstacle and ignoring the Gopher or the Tombstone power-up. Appears in Stage 3.
+
   - Collision events trigger the death of the player and visual effects (e.g., sparks, explosion animations).
 
 - **Power-Up System:**  
