@@ -91,7 +91,7 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
 - **Friendlies Interactions:**
 
-      - Gopher: Has infinite health, drawing them towards it and killing them on impact. Does not harm the player and cannot be killed by the player. Disappears after it has fully crossed the screen.
+      - Gopher:
 
 - **Power-Up System:**  
 
