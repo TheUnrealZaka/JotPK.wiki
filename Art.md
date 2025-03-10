@@ -106,6 +106,42 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
         ![Wagon Wheel](https://via.placeholder.com/256x256.png?text=Wagon+Wheel)
 
+      - Boots 1
+
+        ![Boots 1](https://via.placeholder.com/256x256.png?text=Boots+1)
+
+      - Boots 2
+
+        ![Boots 2](https://via.placeholder.com/256x256.png?text=Boots+2)
+
+      - Gun 1
+
+        ![Gun 1](https://via.placeholder.com/256x256.png?text=Gun+1)
+
+      - Gun 2
+
+        ![Gun 2](https://via.placeholder.com/256x256.png?text=Gun+2)
+
+      - Gun 3
+
+        ![Gun 3](https://via.placeholder.com/256x256.png?text=Gun+3)
+
+      - Gun 4
+
+        ![Gun 4](https://via.placeholder.com/256x256.png?text=Gun+4)
+
+      - Ammo 1
+
+        ![Ammo 1](https://via.placeholder.com/256x256.png?text=Ammo+1)
+
+      - Ammo 2
+
+        ![Ammo 2](https://via.placeholder.com/256x256.png?text=Ammo+2)
+
+      - Ammo 3
+
+        ![Cowboy Player](https://via.placeholder.com/256x256.png?text=Ammo+3)
+
 <br>
 
 *Example Sprite Sheet:*
