@@ -87,11 +87,55 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
   - **Types:** Speed boosts, rapid-fire upgrades, bullet damage increases, special items with unique effects, and extra lives.
 
+      - 1 Coin: Increases the coin amount by one. 
+
+      - 5 Coin: Increases the coin amount by five. Appears less than the 1 Coin.
+
+      - 1-Up: Increases the life count by one.
+
+      - Coffee: Increases movement speed for 16 seconds.
+
+      - Heavy Machine Gun: Increases the fire rate for 12 seconds.
+
+      - Screen Nuke: Instantly destroys every enemy on-screen, but they don't drop items.
+
+      - Shotgun: Shots three bullets at a slower rate for 12 seconds.
+
+      - Smoke Bomb: Teleports the player to a random location and stuns the enemies for 4 seconds.
+
+      - Sheriff Badge: Increases fire rate and movement speed, and causes three bullets to be fired at once in a cone.
+
+      - Tombstone: The player becomes a zombie for a brief amount of time, granting increased movement speed and the ability to kill on contact. Enemies flee from the player. Lasts about 8 seconds.
+
+      - Wagon Wheel: Causes the player to shoot in eight directions at once for 12 seconds.
+
   - **Function:** Collecting power-ups enhances the player's offensive and defensive capabilities, offering strategic advantages.
 
 - **In-Game Store:**  
 
   - Allows players to spend collected coins on permanent upgrades or extra lives.
+
+      - Boot 1: Permanently increases movement speed. Costs 8 coins.
+
+      - Boot 2: Permanently increases movement speed, more than the Boot 1. Costs 20 coins.
+
+      - Gun 1: Permanently increases bullet speed. Costs 10 coins.
+
+      - Gun 2: Permanently increases bullet speed, more than the Gun 1. Costs 20 coins.
+
+      - Gun 3: Permanently increases bullet speed, more than the Gun 2. Costs 30 coins.
+
+      - Super-Gun: Applies the effect of the Shotgun powerup permanently without the fire-rate debuff. Costs 99 coins.
+
+      - Ammo 1: Increases bullet damage by 2. Costs 15 coins.
+
+      - Ammo 2: Increases bullet damage by 3. Costs 30 coins.
+
+      - Ammo 3: Increases bullet damage by 4. Costs 45 coins.
+
+      - 1-Up: Costs 10 coins.
+
+      - Sheriff Bandage: Costs 10 coins.
 
 - **Event Handling:**
 
