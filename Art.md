@@ -24,7 +24,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Cowboy (Boss)
 
-        ![Cowboy Boss](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Cowboy Boss](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/cowboy%20boss.gif)
 
       - Fector (Boss)
 
@@ -54,11 +54,11 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Mummy
 
-        ![Mummy](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Mummy](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/mummy.gif)
 
       - Imp
 
-        ![Imp](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Imp](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/imp.gif)
 
       - Gopher
 
