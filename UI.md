@@ -93,15 +93,16 @@ The UI sprite sheet contains all the essential visual elements for both the menu
 - **Typography:**  
 
   - Timer
-    a
+
+    [Timer](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Timer.png)
 
   - Lives
 
-    a
+    [Lives](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Counter_Lives.png)
 
   - Coins
 
-    a
+    [Coins](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Counter_Coins.png)
 
 ## Customizability & Accessibility
 
