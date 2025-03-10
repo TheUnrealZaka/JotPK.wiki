@@ -14,7 +14,13 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Cowboy (Player)
 
-        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
+        ![Cowboy Player Up](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/PJ_Up.gif)
+
+        ![Cowboy Player Down](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/PJ_Down.gif)
+
+        ![Cowboy Player Right](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/PJ_Right.gif)
+
+        ![Cowboy Player Left](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/PJ_Left.gif)
 
       - Cowboy (Boss)
 
