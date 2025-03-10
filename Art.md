@@ -155,8 +155,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
       - Area 1 - Prairie
 
           - Map 1
-
-            ![Map 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201.gif)
+![Map 1](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Area%201.gif)
 
           - Map 2
 
