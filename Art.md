@@ -10,9 +10,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
   - All character animations—including the Prairie King, monsters, cowboy and the Gopher —are rendered in PNG format with full transparency.  
 
-  - Animations cover multiple states such as idle, running, shooting, and dying.  
-
-  - Sprite dimensions are optimized using power-of-two resolutions (e.g., 128x128, 256x256) to ensure smooth performance.
+  - Animations cover multiple states such as idle, running, shooting, and dying.
 
 - **Item & Explosion Sprites:**  
 
@@ -52,8 +50,6 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 - **Workflow:**  
 
   - The process begins with concept sketches and mood boards, followed by detailed character and environment designs.  
-
-  - Final assets are then digitized, refined, and exported in PNG format with proper transparency and power-of-two dimensions to ensure in-game efficiency.
 
 ---
 
