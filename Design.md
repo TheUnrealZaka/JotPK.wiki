@@ -89,6 +89,10 @@ The game is divided into **13 distinct rooms**, each carefully designed to incre
 
   - Collision events trigger the death of the player and visual effects (e.g., sparks, explosion animations).
 
+- **Friendlies Interactions:**
+
+      - Gopher: Has infinite health, drawing them towards it and killing them on impact. Does not harm the player and cannot be killed by the player. Disappears after it has fully crossed the screen.
+
 - **Power-Up System:**  
 
   - **Types:** Speed boosts, rapid-fire upgrades, bullet damage increases, special items with unique effects, and extra lives.
