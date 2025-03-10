@@ -212,7 +212,7 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Final Scene
 
-       ![Final Scene](https://via.placeholder.com/256x256.png?text=Final+Scene)
+       ![Final Scene](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/Maps/Ending%20Scene)
 
 <br>
 
