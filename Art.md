@@ -14,47 +14,47 @@ Journey of the Prairie King draws inspiration from classic Western iconography c
 
       - Cowboy (Player)
 
-        ![Cowboy Player](https://via.placeholder.com/256x256.png?text=Cowboy+Player)
+        ![Cowboy Player](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Cowboy (Boss)
 
-        ![Cowboy Boss](https://via.placeholder.com/256x256.png?text=Cowboy+Boss)
+        ![Cowboy Boss](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Fector (Boss)
 
-        ![Fector](https://via.placeholder.com/256x256.png?text=Fector)
+        ![Fector](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Orc
 
-        ![Orc](https://via.placeholder.com/256x256.png?text=Orc)
+        ![Orc](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Spikeball
 
-        ![Spikeball](https://via.placeholder.com/256x256.png?text=Spikeball)
+        ![Spikeball](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Ogre
 
-        ![Ogre](https://via.placeholder.com/256x256.png?text=Ogre)
+        ![Ogre](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Mushroom
 
-        ![Mushroom](https://via.placeholder.com/256x256.png?text=Mushroom)
+        ![Mushroom](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Evil Butterfly
 
-        ![Evil Butterfly](https://via.placeholder.com/256x256.png?text=Evil+Butterfly)
+        ![Evil Butterfly](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Mummy
 
-        ![Mummy](https://via.placeholder.com/256x256.png?text=Mummy)
+        ![Mummy](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Imp
 
-        ![Imp](https://via.placeholder.com/256x256.png?text=Imp)
+        ![Imp](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
       - Gopher
 
-        ![Gopher](https://via.placeholder.com/256x256.png?text=Gopher)
+        ![Gopher](https://raw.githubusercontent.com/Amphoreous/JotPK/refs/heads/patch-Sofia/resources/GIFS/name.gif)
 
 - **Item & Explosion Sprites:**  
 
