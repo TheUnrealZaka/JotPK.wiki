@@ -31,7 +31,7 @@ The twin-stick shooter genre evolved from early arcade classics such as [Robotro
 
 ## History of the Game
 
-Journey of the Prairie King originally appeared as an arcade mini-game within the indie farming simulator Stardew Valley, found inside "The Stardrop Saloon," developed by ConcernedApe. Quickly becoming a fan-favorite, it was praised for its retro-inspired action and challenging gameplay.
+Journey of the Prairie King originally appeared as an arcade mini-game within the indie farming simulator Stardew Valley, found inside "The Stardrop Saloon," developed by ConcernedApe (Eric Barone), and published in 2016. Quickly becoming a fan-favorite, it was praised for its retro-inspired action and challenging gameplay.
 
 Recognizing its potential, the game was expanded into a standalone project for academic and developmental purposes. This enhanced version features:
 
